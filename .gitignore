@@ -1,0 +1,45 @@
+# Python virtual environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files containing secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/.env.local
+
+# Node.js / Frontend dependencies and builds
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Application Database & Search Indexes
+bm25_indexes/
+backend/bm25_indexes/
+qdrant_storage/
+backend/qdrant_storage/
+*.pkl
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln
+*.swp

@@ -1,0 +1,33 @@
+# Core dependencies
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+
+# YouTube & API
+youtube-transcript-api>=0.6.2
+google-api-python-client>=2.100.0
+
+# Web framework
+fastapi>=0.109.0
+uvicorn>=0.27.0
+
+# Embeddings & ML models
+sentence-transformers>=2.2.2
+torch>=2.0.0
+
+# Vector store
+qdrant-client>=1.18.0
+
+# Retrieval & ranking
+rank-bm25>=0.2.2
+# Cross-encoders are built into sentence-transformers (import as: from sentence_transformers import CrossEncoder)
+
+# LLM APIs & local inference
+anthropic>=0.25.0
+requests>=2.31.0
+
+# Utilities
+numpy>=1.24.3
+scikit-learn>=1.3.2
+
+# Optional but recommended
+pysbd>=0.3.4  # Sentence boundary detection for transcript cleaning
